@@ -1,795 +1,418 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!-->
-<html class="no-js">
-<!--<![endif]-->
-
-<!-- CDN DE SCROLL ANIMADO -->
-
-<head lang="es">
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description"
-        content="Portafolio online de un Ingeniero de software. Jhony Sarria Revelo, creador de sitios webs atractivos, dinamicos e intuitivos.">
-    <meta name="keywords" content="Ingeniero de software">
-    <meta name="author" content="Geraldo González">
-
-    <title>Jhony Sarria Revelo | Software Engineer</title>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" />
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css">
-    <link href="https://fonts.googleapis.com/css?family=Indie+Flower&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Oswald:300,400,500,600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/lightbox.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/styleload.css">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0d17">
+  <meta name="author" content="Jhony Sarria Revelo">
+  <meta name="description" content="Portfolio of Jhony Sarria Revelo, a full-stack developer working with Java, Python, Node.js, Angular, and React.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jhony Sarria Revelo | Full-Stack Developer">
+  <meta property="og:description" content="Portfolio of Jhony Sarria Revelo, a full-stack developer working with Java, Python, Node.js, Angular, and React.">
+  <meta property="og:url" content="https://jhonycodeia.github.io/portafolio-en/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://jhonycodeia.github.io/portfolio-assets/media/stack.jpg">
+  <link rel="canonical" href="https://jhonycodeia.github.io/portafolio-en/">
+  <link rel="alternate" hreflang="es" href="https://jhonycodeia.github.io/portafolio-es/">
+  <link rel="alternate" hreflang="en" href="https://jhonycodeia.github.io/portafolio-en/">
+  <link rel="icon" href="../portfolio-assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../portfolio-assets/portfolio.css">
+  <script src="../portfolio-assets/portfolio.js" defer></script>
+  <title>Jhony Sarria Revelo | Full-Stack Developer</title>
 </head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#inicio" translate="no">
+        <span class="brand-mark" aria-hidden="true">JS</span><span>Jhony Sarria</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#proyectos">Projects</a>
+        <a class="nav-link" href="#conocimientos">Profile</a>
+        <a class="nav-link" href="#idiomas">Languages</a>
+        <a class="nav-link" href="#certificados">Credentials</a>
+        <a class="nav-link" href="#contacto">Contact</a>
+      </nav>
+      <nav class="language" aria-label="Language">
+        <a href="../portafolio-es/index.html" hreflang="es" lang="es" aria-label="Español">ES</a>
+        <span aria-current="page" lang="en" aria-label="English">EN</span>
+      </nav>
+    </div>
+  </header>
 
-<body>
-    <!--[if lt IE 7]>
-            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
-        <![endif]-->
+  <main id="contenido" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div>
+          <p class="hero-role">Full-Stack Developer</p>
+          <h1 id="hero-title" translate="no">Jhony Sarria <span>Revelo</span></h1>
+          <p class="hero-lead">I build web applications end to end, with APIs in Java, Python, and Node.js and interfaces in Angular and React.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#proyectos">View Projects<span aria-hidden="true">↓</span></a>
+            <a class="button" href="#contacto">Get in Touch</a>
+          </div>
+          <p class="availability">Open to full-stack roles</p>
+        </div>
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img class="hero-image" src="../portfolio-assets/media/stack.jpg" width="1120" height="1120" alt="" fetchpriority="high">
+            <figcaption>
+              <ul class="layer-key" aria-label="Application layers">
+                <li translate="no">Frontend</li><li translate="no">API</li><li>Data</li>
+              </ul>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <ul class="shell tech-strip" aria-label="Core Technologies">
+        <li>Core Technologies</li>
+        <li translate="no">Java</li>
+        <li translate="no">Spring Boot</li>
+        <li translate="no">Python</li>
+        <li translate="no">FastAPI</li>
+        <li translate="no">Node.js</li>
+        <li translate="no">Angular</li>
+        <li translate="no">React</li>
+      </ul>
+    </section>
 
-    <!-- <section class="barra-carga" id="barra-carga">
-            <div class="carga">
-                <div class="linea"></div>
-                <div class="linea"></div>
-                <div class="linea"></div>
-                <div class="linea"></div>
-                <div class="linea"></div>
-                <div class="linea"></div>
-                <div class="linea"></div>
-                <div class="linea"></div>
-            </div>
-        </section> -->
-    <nav class="menu">
-        <div class="foto">
-            <p><img src="img/foto.jpg" alt="Geraldo González" class="foto"></p>
+    <section class="section" id="proyectos" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="work-title">Featured Project</h2>
         </div>
-        <div class="contenedor contenedor-menu">
-            <a href="#sobre-mi">About Me</a>
-            <a href="#proyectos">Jobs</a>
-            <a href="#conocimientos">Skills</a>
-            <a href="#contacto">Social Networks</a>
-        </div>
-        <div class="idiomas">
-            <div class="esp idioma">
-                <a href="../portafolio-es/index.html"><img src="img/español.png" class="bandera" alt="Spanish"
-                        title="Spanish"></a>
+        <article class="work work-featured">
+          <div class="work-body">
+            <p class="work-meta">Desktop App / <time datetime="2026">2026</time></p>
+            <h3 lang="es" translate="no">Transcriptor Local</h3>
+            <p class="work-description">Transcribes Windows system audio and microphone input in Spanish or English, from either source or both at once. The app processes audio on the device with Whisper and saves each transcript to its own text file.</p>
+            <ul class="tags" translate="no"><li>Python</li><li>faster-whisper</li><li>PySide6</li><li>WASAPI</li></ul>
+            <a class="text-link" href="https://github.com/jhonycodeia/trascriptor">View Transcriptor on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="transcript-flow" aria-hidden="true">
+            <div class="capture-sources">
+              <div class="capture-source"><span>Windows Audio</span><span class="capture-wave"></span></div>
+              <div class="capture-source"><span>Microphone</span><span class="capture-wave"></span></div>
             </div>
-            <div class="eng idioma">
-                <img src="img/english.png" class="bandera active" alt="English" title="English">
-            </div>
+            <div class="capture-output"><span>Local Whisper</span><span class="capture-arrow">→</span><span class="capture-txt">.txt</span></div>
+          </div>
+        </article>
+        <details class="disclosure archive" id="archivo">
+          <summary>Other Academic Projects</summary>
+          <div class="work-grid">
+            <article class="work">
+              <div class="work-media">
+                <img src="../portfolio-assets/media/courses.jpg" width="1080" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="work-body">
+                <p class="work-meta"><span translate="no">Backend</span> / <time datetime="2021">2021</time></p>
+                <h3>Course Management API</h3>
+                <p class="work-description">An academic Spring Boot backend with services for courses, users, exams, and responses. An API gateway provides a single entry point.</p>
+                <ul class="tags" translate="no"><li>Java</li><li>Spring Boot</li><li>Hibernate</li><li>PostgreSQL</li></ul>
+                <a class="text-link" href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Cursos" aria-label="View Code on GitHub · Course Management API">View Code on GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="work">
+              <div class="work-media">
+                <img src="../portfolio-assets/media/knowledge.jpg" width="1080" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="work-body">
+                <p class="work-meta"><span translate="no">Full stack</span> / <time datetime="2019">2019</time></p>
+                <h3>G+ | Knowledge Management</h3>
+                <p class="work-description">An academic application that organizes documents and knowledge capsules by area, category, and process. It uses PrimeFaces for the interface and PostgreSQL for persistence.</p>
+                <ul class="tags" translate="no"><li>Java</li><li>Spring</li><li>PrimeFaces</li><li>PostgreSQL</li></ul>
+                <a class="text-link" href="https://github.com/jhonycodeia/UniversityProyects/tree/master/SistemaGestionConocimiento" aria-label="View Code on GitHub · G+ | Knowledge Management">View Code on GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+          <ul class="archive-list">
+            <li><a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/SaberProTool"><strong translate="no">Saber Pro Tool <span aria-hidden="true">↗</span></strong><span class="archive-desc">Preparation for the Saber Pro exams</span><time datetime="2018">2018</time></a></li>
+            <li><a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Banco"><strong translate="no">Banco <span aria-hidden="true">↗</span></strong><span class="archive-desc">Banking operations simulator</span><time datetime="2018">2018</time></a></li>
+            <li><a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Red_Socierty"><strong translate="no">Red Socierty <span aria-hidden="true">↗</span></strong><span class="archive-desc">Social networking prototype</span><time datetime="2016">2016</time></a></li>
+            <li><a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Discretas"><strong translate="no">Brite Learn <span aria-hidden="true">↗</span></strong><span class="archive-desc">Online learning project</span><time datetime="2016">2016</time></a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="section stack" id="conocimientos" aria-labelledby="sobre-mi">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="sobre-mi">Technical Profile</h2>
+          <p>I’m a software engineer who works on APIs, B2B and B2C e-commerce, and web interfaces. My experience spans analysis, design, development, testing, support, and maintenance.</p>
         </div>
-    </nav>
-    <header class="header">
-        <div class="contenedor contenedor-header">
-            <div class="nombre">
-                <span class="fade-in">Jhony Sarria Revelo</span>
-                
-            </div>
-            <h2 class="profesion">Software Engineer</h2>
-            
+        <div class="stack-grid">
+          <div class="stack-part">
+            <h3>Backend &amp; Commerce</h3>
+            <ul class="tags" translate="no"><li>Java</li><li>Spring Framework</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>Node.js</li><li>Groovy</li><li>OpenAPI</li><li>SAP Commerce</li><li>ImpEx</li><li>MedusaJS</li><li>REST</li><li>Hibernate</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Frontend</h3>
+            <ul class="tags" translate="no"><li>Angular</li><li>React</li><li>Spartacus</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Databases</h3>
+            <ul class="tags" translate="no"><li>PostgreSQL</li><li>MySQL</li><li>SQL Server</li><li>SAP HANA</li><li>SQL</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Messaging</h3>
+            <ul class="tags" translate="no"><li>Apache Kafka</li><li>RabbitMQ</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Testing &amp; Quality</h3>
+            <ul class="tags" translate="no"><li>JUnit</li><li>Mockito</li><li>SonarQube</li><li>JaCoCo</li><li>TDD</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Delivery &amp; Observability</h3>
+            <ul class="tags" translate="no"><li>Git</li><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li><li>Grafana</li><li>Prometheus</li><li>Kibana</li><li>Dynatrace</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Architecture &amp; Assisted Development</h3>
+            <ul class="tags"><li translate="no">DDD</li><li translate="no">BDD</li><li>Design Patterns</li><li>Spec-Driven Development</li><li translate="no">Spec Kit</li><li translate="no">Codex</li><li translate="no">Hermes</li></ul>
+          </div>
+          <div class="stack-part">
+            <h3>Agile Methods &amp; Collaboration</h3>
+            <ul class="tags" translate="no"><li>Scrum</li><li>Kanban</li><li>Jira</li><li>Confluence</li></ul>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section spoken-languages" id="idiomas" aria-labelledby="languages-title">
+      <div class="shell">
+        <h2 id="languages-title">Languages</h2>
+        <dl class="language-levels">
+          <div><dt>Spanish</dt><dd>Native</dd></div>
+          <div><dt>English</dt><dd>B2 <span>Upper Intermediate</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section documents" id="certificados" aria-labelledby="docs-title">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="docs-title">Credentials</h2>
+          <p>Open any document to enlarge it or view the original.</p>
+        </div>
+        <details class="disclosure" id="certificaciones" open>
+          <summary>Featured Certifications</summary>
+          <ul class="document-grid document-grid--featured">
+<li>
+                <a class="doc-link" href="img/certificados/ITIL.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/ITIL.jpg" alt="" width="311" height="440" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">ITIL® Foundation · AXELOS / PeopleCert</span>
+                </a>
+              </li><li>
+                <a class="doc-link" href="img/certificados/SMPC.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/SMPC.jpg" alt="" width="440" height="311" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Scrum Master (SMPC)</span>
+                </a>
+              </li><li>
+                <a class="doc-link" href="img/certificados/SPOP.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/SPOP.jpg" alt="" width="440" height="311" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Scrum Product Owner (SPOPC)</span>
+                </a>
+              </li>          </ul>
+        </details>
+        <details class="disclosure">
+          <summary>Other Scrum Credentials</summary>
+          <ul class="document-grid document-grid--supporting">
+<li>
+                <a class="doc-link" href="img/certificados/SFPC.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/SFPC.jpg" alt="" width="440" height="311" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Scrum Foundation (SFPC)</span>
+                </a>
+              </li><li>
+                <a class="doc-link" href="img/certificados/SDPC.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/SDPC.jpg" alt="" width="440" height="311" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Scrum Developer (SDPC)</span>
+                </a>
+              </li>          </ul>
+        </details>
+        <details class="disclosure" id="reconocimientos">
+          <summary>Recognition &amp; Assessments</summary>
+          <ul class="document-grid">
+              <li>
+                <a class="doc-link" href="img/certificados/SemilleroInternacional.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/SemilleroInternacional.jpg" alt="" width="440" height="339" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">International Research Group</span>
+                </a>
+              </li>
+              <li>
+                <a class="doc-link" href="img/certificados/SemilleroDepartamental.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/SemilleroDepartamental.jpg" alt="" width="440" height="315" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Regional Research Group</span>
+                </a>
+              </li>
+              <li>
+                <a class="doc-link" href="img/certificados/meritoria.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/meritoria.jpg" alt="" width="346" height="440" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Meritorious Degree Project</span>
+                </a>
+              </li>
+              <li>
+                <a class="doc-link" href="img/certificados/english.jpg">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/english.jpg" alt="" width="311" height="440" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">English Proficiency Certificate</span>
+                </a>
+              </li>
+              <li>
+                <a class="doc-link" href="img/certificados/javabasic.png">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/javabasic.jpg" alt="" width="440" height="330" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">Java (Basic) · HackerRank</span>
+                </a>
+              </li>
+              <li>
+                <a class="doc-link" href="img/certificados/sqlbasic.png">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/sqlbasic.jpg" alt="" width="440" height="330" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">SQL (Basic) · HackerRank</span>
+                </a>
+              </li>
+              <li>
+                <a class="doc-link" href="img/certificados/sqlintermediate.png">
+                  <span class="doc-preview">
+                    <img src="../portfolio-assets/previews/sqlintermediate.jpg" alt="" width="440" height="330" loading="lazy" decoding="async">
+                  </span>
+                  <span class="doc-title">SQL (Intermediate) · HackerRank</span>
+                </a>
+              </li>
+          </ul>
+        </details>
+        <div class="course-showcase" id="cursos">
+          <div class="course-heading">
+            <div><h3>Featured Courses</h3><p>Microservices, Java, Spring, and automated testing.</p></div>
+          </div>
+          <ul class="document-grid document-grid--featured">
+                <li>
+                  <a class="doc-link" href="img/certificados/UC-ed917fde-d7e1-4157-8095-873dee2f00c0.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Microservices with Spring Cloud & Apache Kafka</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="doc-link" href="img/certificados/udemyMockitoJunit.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Unit Testing with Spring Boot & Mockito</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="doc-link" href="img/certificados/springFramework5.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Spring Framework & Spring Boot</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+          </ul>
+          <div class="course-groups">
+            <section class="course-group" aria-label="Java, Testing & Architecture">
+              <h3>Java, Testing & Architecture</h3>
+              <ul class="document-grid document-grid--supporting">
+                <li>
+                  <a class="doc-link" href="https://udemy-certificate.s3.amazonaws.com/image/UC-ebe0ee2d-b08a-416f-be39-80f51b65de89.jpg?v=1679016057000">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Professional Java Development with Java 11 & 17</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="doc-link" href="img/certificados/udemySyncronys.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Concurrency & Asynchronous Java</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="doc-link" href="img/certificados/udemyStream.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Modern Java & Streams</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+            <section class="course-group" aria-label="Software Design & Quality">
+              <h3>Software Design &amp; Quality</h3>
+              <ul class="document-grid document-grid--supporting">
+                <li>
+                  <a class="doc-link" href="img/certificados/cleanCode.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Clean Code</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+            <section class="course-group" aria-label="Enterprise Platforms">
+              <h3>Enterprise Platforms</h3>
+              <ul class="document-grid document-grid--supporting">
+                <li>
+                  <a class="doc-link" href="https://udemy-certificate.s3.amazonaws.com/image/UC-6f4813db-1a2d-406a-b4c3-d0a532303ae3.jpg">
+                    <span class="doc-preview doc-preview--external" aria-label="Udemy course"><span class="udemy-mark" aria-hidden="true">U</span><span>Udemy</span></span>
+                    <span class="doc-title">Oracle WebLogic Fundamentals</span><span class="course-action">View certificate</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="shell contact-content">
+        <div>
+          <h2 id="contact-title">Let’s Talk About Your Team</h2>
+          <p>I’m looking for a full-stack role where I can help design APIs and build web applications.</p>
+        </div>
+        <div class="actions">
+          <a class="button button-primary" href="https://www.linkedin.com/in/jhony-sarria-422254156/">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://github.com/jhonycodeia">View GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <span translate="no">Jhony Sarria Revelo</span>
+      <a class="text-link" href="#inicio">Back to Top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="viewer" aria-labelledby="viewer-title" data-loading="Loading document…" data-error="The document couldn’t load. Try “Open Original”.">
+    <header class="viewer-header">
+      <h2 id="viewer-title" aria-live="polite">Enlarged Document View</h2>
+      <button class="button viewer-close" type="button" data-close aria-label="Close Viewer"><span aria-hidden="true">×</span></button>
     </header>
-
-    <main class="main">
-        <section class="sobre-mi">
-            <img src="img/bg.jpg" style="position: absolute;
-                top: 40px; left: 40px;width: 90%;z-index: -1;" class="loaded"/>
-            <div class="contenedor contenedor-sobre-mi">
-                <h2 class="titulo" id="sobre-mi">About Me</h2>
-                <div class="texto">
-                    <p class="direccion"><span class="dir">C: briefcase/jsarria <a href="cv/index.html">See my cv</a></span></p>
-                    <p class="descripcion">
-                        $
-                        <span id="tagline">
-                            Welcome: <br><br>
-
-                            I'm a Software Engineer, I really like ... <ins> 1.5 </ins> Wait, do you know what it is?
-                            not that?
-                            'Software Engineer'. Let's see, I'll explain: <br> <br>
-
-                            <strong> Software Engineers </strong> are in charge of analyzing, designing, creating and
-                            testing
-                            computer and software systems. In addition, they write software programs to satisfy
-                            the needs of a client or to solve a particular problem <br> <br>
-
-                            Sounds good right?
-                            <br> <br>
-
-                            Yes, I am a certified Software Engineer in ITIL, Scrum professional with more than 3 years
-                            of experience
-                            acquired working in all software life cycles (Analysis, Design,
-                            Development, Testing, Support and Maintenance).
-                            <br> <br>
-                            Thanks to that I am the one, if you are looking to build a quality application
-                            <del></del> </span> <del id="pow-trigger"> </del>
-                    </p>
-                </div>
-                <!--  <div class="boton">
-                   <a class="boton" id="boton">Iniciar consola</a> 
-                </div> -->
-            </div>
-        </section>
-
-
-        <section class="proyectos">
-            <h2 class="titulo" id="proyectos">Some Projects</h2>
-            <div class="contenedor contenedor-proyectos">
-
-                <div class="proyecto">
-                    <article class="portfolio__works__item" id="taxadministrador" style="background-color:#ffff">
-                        <div class="portfolio__works__item__header">
-                            <h3 class="portfolio__works__item__header__title">
-                                Brite Learn
-                            </h3>
-                            <span class="portfolio__works__tools__role" >2016</span>
-                        </div>
-                        <div class="foto">
-                            <a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Discretas"
-                                target="_blank"><img
-                                    src="https://cdn.elearningindustry.com/wp-content/uploads/2020/12/moocs-the-game-changer-in-online-learning.jpg"
-                                    alt=""></a>
-                        </div>
-
-                        <div class="portfolio__works__tools">
-                            <div class="portfolio__works__tools__role">Full Stack</div>
-                            <div>
-                                <i class="fab fa-node-js fa-lg" style="color:#026e00;"></i>
-                                <i class="fab fa-html5 fa-lg" style="color:#e57f16;"></i>
-                                <i class="fab fa-js fa-lg" style="color:#ffeb00;background:#2d2d2d;"></i>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="proyecto">
-                    <article class="portfolio__works__item" id="taxadministrador" style="background-color:#ffff">
-                        <div class="portfolio__works__item__header">
-                            <h3 class="portfolio__works__item__header__title">
-                                Red Socierty
-                            </h3>
-                            <span class="portfolio__works__tools__role" >2016</span>
-                        </div>
-                        <div class="foto">
-                            <a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Red_Socierty"
-                                target="_blank"><img
-                                    src="data:image/jpeg;base64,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"
-                                    alt=""></a>
-                        </div>
-
-                        <div class="portfolio__works__tools">
-                            <div class="portfolio__works__tools__role">Full Stack</div>
-                            <div>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/java-coffee-cup-logo.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="proyecto">
-                    <article class="portfolio__works__item" id="taxadministrador" style="background-color:#ffff">
-                        <div class="portfolio__works__item__header">
-
-                            <h3 class="portfolio__works__item__header__title">
-                                Bank
-                            </h3>
-                            <span class="portfolio__works__tools__role" >2018</span>
-                        </div>
-                        <div class="foto">
-                            <a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Banco"
-                                target="_blank"><img
-                                    src="https://images.cointelegraph.com/images/1434_aHR0cHM6Ly9zMy5jb2ludGVsZWdyYXBoLmNvbS9zdG9yYWdlL3VwbG9hZHMvdmlldy9jMTkwNmRiYTdmMmEyNTU5OTBjNzE5MmNjZWZiMTMxYy5qcGc=.jpg"
-                                    alt=""></a>
-                        </div>
-
-                        <div class="portfolio__works__tools">
-                            <div class="portfolio__works__tools__role">Full Stack</div>
-                            <div>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/java-coffee-cup-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/spring-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" />
-                                        </i>
-                                        <i class="fab">
-                                            <img
-                                                src="http://primefaces.org/wp-content/uploads/fbrfg/android-chrome-192x192.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg"
-                                                alt="postgresql" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="proyecto">
-                    <article class="portfolio__works__item" id="taxadministrador" style="background-color:#ffff">
-                        <div class="portfolio__works__item__header">
-
-                            <h3 class="portfolio__works__item__header__title">
-                                Saber Pro Tool
-                            </h3>
-                            <span class="portfolio__works__tools__role" >2018</span>
-                        </div>
-                        <div class="foto">
-                            <a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/SaberProTool"
-                                target="_blank"><img
-                                    src="https://www.ecestaticos.com/image/clipping/996/747/7ba2bf270a0d2383052ac1dc127e591b/4-trucos-psicologicos-para-acertar-las-respuestas-en-un-examen-tipo-test.jpg"
-                                    alt=""></a>
-                        </div>
-
-
-                        <div class="portfolio__works__tools">
-                            <div class="portfolio__works__tools__role">Full Stack</div>
-                            <div>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/java-coffee-cup-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/spring-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" />
-                                        </i>
-                                        <i class="fab">
-                                            <img
-                                                src="http://primefaces.org/wp-content/uploads/fbrfg/android-chrome-192x192.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg"
-                                                alt="postgresql" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="proyecto">
-                    <article class="portfolio__works__item" id="taxadministrador" style="background-color:#ffff">
-                        <div class="portfolio__works__item__header">
-
-                            <h3 class="portfolio__works__item__header__title">
-                                G+
-                            </h3>
-                            <span class="portfolio__works__tools__role" >2019</span>
-                        </div>
-                        <div class="foto">
-                            <a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/SistemaGestionConocimiento"
-                                target="_blank"><img
-                                    src="https://apd-images.imgix.net/uploads/sites/2/2018/10/gestion-de-conocimiento-empresarial-por-que-es-tan-importante-.jpg?auto=compress%2Cformat&crop=edges&fit=crop&ixlib=php-1.1.0&w=900&s=ad339ff82f14c9a46aeef166e97a271d"
-                                    alt=""></a>
-                        </div>
-
-                        <div class="portfolio__works__tools">
-                            <div class="portfolio__works__tools__role">Full Stack</div>
-                            <div>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/java-coffee-cup-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/spring-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" />
-                                        </i>
-                                        <i class="fab">
-                                            <img
-                                                src="http://primefaces.org/wp-content/uploads/fbrfg/android-chrome-192x192.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg"
-                                                alt="postgresql" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="proyecto">
-                    <article class="portfolio__works__item" id="taxadministrador" style="background-color:#ffff">
-                        <div class="portfolio__works__item__header">
-
-                            <h3 class="portfolio__works__item__header__title">
-                                Courses
-                            </h3>
-                            <span class="portfolio__works__tools__role" >2021</span>
-                        </div>
-                        <div class="foto">
-                            <a href="https://github.com/jhonycodeia/UniversityProyects/tree/master/Cursos"
-                                target="_blank"><img
-                                    src="https://www.trecebits.com/wp-content/uploads/2020/04/Examenes.jpg"
-                                    alt=""></a>
-                        </div>
-
-                        <div class="portfolio__works__tools">
-                            <div class="portfolio__works__tools__role">Backend</div>
-                            <div>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/java-coffee-cup-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/spring-logo.png" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" />
-                                        </i>
-                                        <i class="fab">
-                                            <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg"
-                                                alt="postgresql" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-
-        </section>
-        <div class="conocimientos">
-            <div class="contenedor" id="conocimientos">
-                <section>
-                    <article class="welcome article--show" id="welcome">
-                        <h2 class="welcome__title">TECHNOLOGIES</h2>
-                        <div class="welcome__container-stack">
-                            <!-- Frontend -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Frontend</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-html5" style="color:#f16529;"></i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-css3-alt" style="color:#0170ba;"></i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/bootstrap.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/angularjs.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Lenguajes -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">programming languages</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/64/000000/typescript.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/java-coffee-cup-logo.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/dusk/64/000000/python.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Backend -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Frameworks</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/spring-logo.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://www.vectorlogo.zone/logos/hibernate/hibernate-icon.svg" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/dusk/64/000000/selenium-test-automation.png"/>
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Gestor Versiones -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Version Managers</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-gitlab" style="color:#ED1C24;"></i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-github"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Aplicaciones -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Applications</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://d29fhpw069ctt2.cloudfront.net/icon/image/38823/preview.svg" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://pbs.twimg.com/profile_images/721661302196842496/8mAJQD05_400x400.jpg" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://img.icons8.com/fluent/48/000000/microsoft-excel-2019.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-trello" style="color:#0079bf;"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Databases -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Database</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <img src="https://cdn.worldvectorlogo.com/logos/postgresql.svg"
-                                            alt="postgresql" />
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <img src="https://cdn.worldvectorlogo.com/logos/mysql-6.svg" alt="mysql" />
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <img src="https://www.vectorlogo.zone/logos/oracle/oracle-icon.svg" />
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Servicios en la nube -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Cloud Services</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg"
-                                            alt="zeithq" />
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Servidores -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Servers</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-linux" style="color:#2d2d2d;"></i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-ubuntu" style="color:#e95420;"></i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://1.bp.blogspot.com/-EiandTtBnt0/WMMEdlLt-WI/AAAAAAAAT-s/HW0m-DIsgO8o7wLuoXZzltpXBMupDCiRwCLcB/s1600/Oracle-Weblogic-Server.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Tomcat-logo.svg" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <h2 class="welcome__title">Skills</h2>
-                        <div class="welcome__container-stack">
-                            <!-- Frontend -->
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">CI/CD</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="img/bash.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://pbs.twimg.com/profile_images/1224335491899760641/h404B5dU_400x400.jpg" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="img/maven.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/color/48/000000/jenkins.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab fa-docker" style="color:#0091e2;"></i>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">TDD/BDD</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://avatars.githubusercontent.com/u/874086?s=400&v=4" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLUlNxee3rL5JBPgrsqRaqXv_9pTQ03LN_fg&usqp=CAU" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">SCRUM</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img
-                                                src="https://www.mjcachon.com/wp-content/uploads/2018/07/Captura-de-pantalla-2018-07-26-a-las-11.48.11.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <!--div class="welcome__stack">
-                                <h4 class="welcome__stack__title">DDD</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://miro.medium.com/max/413/1*hfB56MXMVDlTEmZlznqbGw.png"/>
-                                        </i>
-                                    </div>
-                                </div>
-                            </div-->
-                        </div>
-                        <h2 class="welcome__title">Soft Skills</h2>
-
-                        <div class="welcome__container-stack">
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Problem Solving, Critical Thinking and Engagement</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/fine-print.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/critical-thinking.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/diamond-ring.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Decision making, Communication and Teamwork</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/decision.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/communication-skill.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/teamwork.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Organized, Disciplined and Time Management</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/toolbox.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/organised--v1.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/time.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="welcome__stack">
-                                <h4 class="welcome__stack__title">Creativity, Collaboration, Adaptability</h4>
-                                <div class="welcome__stack__tools">
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/idea-sharing.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/collaboration.png" />
-                                        </i>
-                                    </div>
-                                    <div class="welcome__stack__tool">
-                                        <i class="fab">
-                                            <img src="https://img.icons8.com/nolan/64/adaptable--v1.png" />
-                                        </i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                </section>
-                <!--. conocimientos -->
-            </div>
-            <!--. contenedor -->
-        </div>
-        <!--. contenedor-conocimientos -->
-        <section class="certificados">
-            <h2 class="titulo" id="certificados">Certificates</h2>
-            <div class="contenedor contenedor-certificados">
-
-                <a href="img/certificados/SFPC.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Scrum Foundation Professional Certificate (SFPC)"><img
-                        src="img/certificados/SFPC.jpg" alt=""></a>
-
-                <a href="img/certificados/SMPC.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Scrum Master Professional Certificate (SMPC)"><img
-                        src="img/certificados/SMPC.jpg" alt=""></a>
-
-                <a href="img/certificados/SDPC.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Scrum Developer Professional Certificate (SDPC)"><img
-                        src="img/certificados/SDPC.jpg" alt=""></a>
-
-                <a href="img/certificados/SPOP.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Scrum Product Owner Professional Certificate (SPOPC)"><img
-                        src="img/certificados/SPOP.jpg" alt=""></a>
-
-                <a href="img/certificados/ITIL.jpg" data-lightbox="certificado"
-                    data-title="Certificado - ITIL® Foundation Certificate in IT Service Management"><img
-                        src="img/certificados/ITIL.jpg" alt=""></a>
-        </section>
-
-        <section class="certificados">
-            <h2 class="titulo" id="certificados">Acknowledgment</h2>
-            <div class="contenedor contenedor-certificados">
-                
-                <a href="img/certificados/SemilleroInternacional.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Semillero Investigacion Internacional"><img
-                    src="img/certificados/SemilleroInternacional.jpg" alt=""></a>
-
-                <a href="img/certificados/SemilleroDepartamental.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Semillero Investigacion Departamental"><img
-                        src="img/certificados/SemilleroDepartamental.jpg" alt=""></a>
-
-                <a href="img/certificados/meritoria.jpg" data-lightbox="certificado"
-                    data-title="Certificado - Meritorious Degree Project"><img
-                    src="img/certificados/meritoria.jpg" alt=""></a>
-
-                <a href="img/certificados/english.jpg" data-lightbox="certificado"
-                    data-title="Certificado - English level"><img
-                    src="img/certificados/english.jpg" alt=""></a>
-
-                <a href="img/certificados/javabasic.png" data-lightbox="certificado"
-                    data-title="Certificado - Java Basic"><img
-                    src="img/certificados/javabasic.png" alt=""></a>
-
-                <a href="img/certificados/sqlbasic.png" data-lightbox="certificado"
-                    data-title="Certificado - SQL Basic"><img
-                    src="img/certificados/sqlbasic.png" alt=""></a>
-
-                <a href="img/certificados/sqlintermediate.png" data-lightbox="certificado"
-                    data-title="Certificado - SQL Intermediate"><img
-                    src="img/certificados/sqlintermediate.png" alt=""></a>                
-        </section>
-
-        <section class="certificados">
-            <h2 class="titulo" id="certificados">Courses</h2>
-            <div class="contenedor contenedor-certificados">
-
-                <a href="https://udemy-certificate.s3.amazonaws.com/image/UC-6f4813db-1a2d-406a-b4c3-d0a532303ae3.jpg" data-lightbox="certificado"
-                    data-title="Udemy Oracle Weblogic desde Cero"><img
-                        src="https://udemy-certificate.s3.amazonaws.com/image/UC-6f4813db-1a2d-406a-b4c3-d0a532303ae3.jpg" alt=""></a>
-
-                <a href="img/certificados/udemyMockitoJunit.jpg" data-lightbox="certificado"
-                data-title="Master Java Unit Testing with Spring Boot & Mockito"><img
-                    src="img/certificados/udemyMockitoJunit.jpg" alt=""></a>
-                
-                <a href="img/certificados/udemySyncronys.jpg" data-lightbox="certificado"
-                data-title="Multithreading,Parallel & Asynchronous Coding in Modern Java"><img
-                    src="img/certificados/udemySyncronys.jpg" alt=""></a>
-
-                <a href="img/certificados/udemyStream.jpg" data-lightbox="certificado"
-                data-title="Modern Java - Learn Java 8 features by coding it"><img
-                    src="img/certificados/udemyStream.jpg" alt=""></a>
-                <a href="https://udemy-certificate.s3.amazonaws.com/image/UC-ebe0ee2d-b08a-416f-be39-80f51b65de89.jpg?v=1679016057000" data-lightbox="certificado"
-                    data-title="Certificación Profesional Desarrollador Java 11 y 17 "><img
-                        src="https://udemy-certificate.s3.amazonaws.com/image/UC-ebe0ee2d-b08a-416f-be39-80f51b65de89.jpg?v=1679016057000" alt=""></a>
-                <a href="img/certificados/cleanCode.jpg" data-lightbox="certificado"
-                data-title="Clean Code"><img
-                    src="img/certificados/cleanCode.jpg" alt=""></a>
-                <a href="img/certificados/springFramework5.jpg" data-lightbox="certificado"
-                data-title="Spring Framework & Spring Boot desde cero a experto"><img
-                    src="img/certificados/springFramework5.jpg" alt=""></a>
-
-                <a href="img/certificados/UC-ed917fde-d7e1-4157-8095-873dee2f00c0.jpg" data-lightbox="certificado"
-                data-title="Microservicios con Spring Cloud y Apache Kafka"><img
-                    src="img/certificados/UC-ed917fde-d7e1-4157-8095-873dee2f00c0.jpg" alt=""></a>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="contenedor">
-            <div class="redes-sociales" id="contacto">
-                <a href="https://www.linkedin.com/in/jhony-sarria-422254156/" target="_blank" class="social linkedin"
-                    title="Linkedin"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/jhonycodeia" target="_blank" class="social github" title="GitHub"><i
-                        class="fab fa-github"></i></a>
-            </div>
-        </div>
-        <p class="autor">Jhony Sarria Revelo - 2021</p>
-        <span><i class="boton-arriba fa fa-chevron-up" id="boton-arriba" aria-hidden="true"></i></span>
-    </footer>
-
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/lightbox-plus-jquery.min.js"></script>
-    <script src="js/t.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/baffle@0.3.6/dist/baffle.min.js"></script>
+    <div class="viewer-stage">
+      <p class="viewer-status" role="status"></p>
+    </div>
+    <div class="viewer-controls">
+      <button class="button" type="button" data-previous><span aria-hidden="true">←</span> Previous</button>
+      <a class="text-link" data-original href="img/certificados/ITIL.jpg" target="_blank" rel="noopener">Open Original <span aria-hidden="true">↗</span></a>
+      <button class="button" type="button" data-next>Next <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
 </body>
-
 </html>
