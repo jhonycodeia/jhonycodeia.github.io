@@ -40,7 +40,7 @@ let current = 0;
 function showDocument(index) {
   current = (index + group.length) % group.length;
   const link = group[current];
-  const label = link.querySelector(".doc-title").textContent.trim();
+  const label = link.querySelector(".doc-title, .course-title").textContent.trim();
   title.textContent = label;
   original.href = link.href;
   previous.hidden = next.hidden = group.length < 2;
