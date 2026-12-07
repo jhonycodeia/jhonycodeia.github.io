@@ -187,6 +187,43 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: var(--accent);
   box-shadow: 0 0 12px #b8e36b77;
 }
+.resume-section {
+  padding-block: clamp(1.5rem, 3.2vw, 2.4rem);
+  border-block-start: 1px solid var(--line);
+  background: radial-gradient(ellipse at 88% 50%, #211b35 0%, transparent 38rem);
+}
+.resume-layout {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  padding: clamp(1.1rem, 2.8vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--violet);
+  border-radius: 0.85rem;
+  background: linear-gradient(105deg, #171525 0%, #191728 72%, #201b32 100%);
+}
+.resume-mark {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.2rem;
+  inline-size: clamp(4.6rem, 8vw, 6rem);
+  aspect-ratio: 1;
+  border: 1px solid #62568c;
+  border-radius: 0.6rem 0.6rem 1.15rem 0.6rem;
+  background: #211c35;
+  color: var(--violet);
+  font-family: var(--display);
+}
+.resume-mark span { font-size: clamp(1.7rem, 3vw, 2.25rem); font-weight: 700; letter-spacing: -0.08em; line-height: 1; }
+.resume-mark small { color: var(--muted); font-size: 0.68rem; letter-spacing: 0.12em; }
+.resume-copy { min-inline-size: 0; }
+.resume-kicker { margin-block-end: 0.35rem; color: var(--violet); font-size: 0.83rem; font-weight: 600; }
+.resume-copy h2 { margin-block-end: 0.42rem; font-size: clamp(1.75rem, 3.1vw, 2.5rem); letter-spacing: -0.055em; }
+.resume-copy > p:last-child { max-inline-size: 46ch; color: var(--muted); font-size: 0.94rem; }
+.resume-actions { display: grid; gap: 0.6rem; min-inline-size: 9.5rem; }
+.resume-actions .button { min-block-size: 46px; }
 .hero-visual { position: relative; min-inline-size: 0; perspective: 1050px; }
 .hero-visual::before {
   content: "";
@@ -687,6 +724,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 54rem) {
   .header-layout { gap: 0.75rem; }
   .site-nav { gap: 0.85rem; }
+  .resume-layout { grid-template-columns: auto minmax(0, 1fr); }
+  .resume-actions { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-grid { gap: 1rem; }
   .hero h1 { font-size: clamp(2.8rem, 7.6vw, 5rem); }
 }
@@ -724,6 +763,10 @@ ul { margin: 0; padding: 0; list-style: none; }
   .archive-list time { grid-column: 2; grid-row: 1 / span 2; }
 }
 @media (max-width: 32rem) {
+  .resume-layout { gap: 0.85rem; padding: 1rem; }
+  .resume-mark { inline-size: 4rem; }
+  .resume-actions { grid-template-columns: minmax(0, 1fr); }
+  .resume-actions .button { inline-size: 100%; }
   .stack-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 21rem) {
