@@ -99,24 +99,49 @@
     <section class="section" id="proyectos" aria-labelledby="work-title">
       <div class="shell">
         <div class="section-intro">
-          <h2 id="work-title">Proyecto destacado</h2>
+          <h2 id="work-title">Proyectos destacados</h2>
+          <p>Un vistazo a una herramienta de escritorio y a un juego de puzles que he creado.</p>
         </div>
-        <article class="work work-featured">
-          <div class="work-body">
-            <p class="work-meta">Aplicación de escritorio / <time datetime="2026">2026</time></p>
-            <h3>Transcriptor local</h3>
-            <p class="work-description">Transcribe en español o inglés lo que suena en Windows y lo que capta el micrófono. Puedes usar una fuente o las dos a la vez. La aplicación procesa el audio con Whisper en el equipo y guarda cada transcripción en su propio archivo de texto.</p>
-            <ul class="tags" translate="no"><li>Python</li><li>faster-whisper</li><li>PySide6</li><li>WASAPI</li></ul>
-            <a class="text-link" href="https://github.com/jhonycodeia/trascriptor">Ver Transcriptor en GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="transcript-flow" aria-hidden="true">
-            <div class="capture-sources">
-              <div class="capture-source"><span>Salida de Windows</span><span class="capture-wave"></span></div>
-              <div class="capture-source"><span>Micrófono</span><span class="capture-wave"></span></div>
+        <div class="work-grid work-grid--featured">
+          <article class="work">
+            <div class="work-media transcript-flow" aria-hidden="true">
+              <div class="capture-sources">
+                <div class="capture-source"><span>Salida de Windows</span><span class="capture-wave"></span></div>
+                <div class="capture-source"><span>Micrófono</span><span class="capture-wave"></span></div>
+              </div>
+              <div class="capture-output"><span>Whisper local</span><span class="capture-arrow">→</span><span class="capture-txt">.txt</span></div>
             </div>
-            <div class="capture-output"><span>Whisper local</span><span class="capture-arrow">→</span><span class="capture-txt">.txt</span></div>
-          </div>
-        </article>
+            <div class="work-body">
+              <p class="work-meta">Aplicación de escritorio / <time datetime="2026">2026</time></p>
+              <h3>Transcriptor local</h3>
+              <p class="work-description">Transcribe en español o inglés el audio de Windows, el micrófono o ambas fuentes a la vez. Whisper procesa el audio en el equipo y guarda cada transcripción en un archivo de texto.</p>
+              <ul class="tags" translate="no"><li>Python</li><li>faster-whisper</li><li>PySide6</li><li>WASAPI</li></ul>
+              <a class="text-link" href="https://github.com/jhonycodeia/trascriptor">Ver Transcriptor en GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="work">
+            <div class="work-media pushbox-preview" aria-hidden="true">
+              <span class="pushbox-level">NIVEL 03 <span>MODO PUZLE</span></span>
+              <div class="pushbox-board">
+                <span class="pushbox-wall pushbox-wall--top"></span>
+                <span class="pushbox-wall pushbox-wall--left"></span>
+                <span class="pushbox-wall pushbox-wall--right"></span>
+                <span class="pushbox-wall pushbox-wall--bottom"></span>
+                <span class="pushbox-goal"></span>
+                <span class="pushbox-crate"></span>
+                <span class="pushbox-player"><i></i></span>
+              </div>
+              <span class="pushbox-controls"><span>↑</span><span>←</span><span>↓</span><span>→</span><b>EMPUJA LA CAJA</b></span>
+            </div>
+            <div class="work-body">
+              <p class="work-meta">Juego de puzles / <time datetime="2026">2026</time></p>
+              <h3>PushBox</h3>
+              <p class="work-description">Un juego de puzles tipo Sokoban: mueve al jugador y empuja cada caja hasta una meta. Explora niveles, crea tableros desde texto y retoma partidas guardadas.</p>
+              <ul class="tags" translate="no"><li>React</li><li>Three.js</li><li>Java</li><li>Spring Boot</li></ul>
+              <a class="text-link" href="https://github.com/jhonycodeia/pushbox">Explorar PushBox en GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
         <details class="disclosure archive" id="archivo">
           <summary>Otros proyectos académicos</summary>
           <div class="work-grid">
@@ -196,7 +221,7 @@
           </div>
           <div class="stack-part">
             <h3>Desarrollo asistido por IA</h3>
-            <ul class="tags"><li lang="en" translate="no">Spec-Driven Development</li><li translate="no">Spec Kit</li><li translate="no">Codex</li><li translate="no">OpenCode</li><li translate="no">Hermes</li></ul>
+            <ul class="tags"><li lang="en" translate="no">Spec-Driven Development</li><li translate="no">Spec Kit</li><li translate="no">Codex</li><li translate="no">OpenCode</li><li translate="no">Orca</li></ul>
           </div>
           <div class="stack-part">
             <h3>Control de versiones</h3>
